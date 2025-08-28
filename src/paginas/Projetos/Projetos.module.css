@@ -1,0 +1,77 @@
+/* Container da grade */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background-color: #0d1b2a; /* Fundo escuro */
+  }
+  
+  /* Cartão de projeto */
+  .card {
+    background-color: #1b263b;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  }
+  
+  /* Container da imagem */
+  .imageContainer {
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+  }
+  
+  /* Imagem do projeto */
+  .image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* Conteúdo do cartão */
+  .content {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* Título */
+  .titulo {
+    font-size: 1.1em;
+    color: #fff;
+    margin-bottom: 8px;
+    text-align: center;
+  }
+  
+  /* Descrição */
+  .descricao {
+    font-size: 0.9em;
+    color: #ccc;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  
+  /* Botão */
+  .botao {
+    padding: 8px 16px;
+    background-color: #003366;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+  }
+  
+  .botao:hover {
+    background-color: #00509e;
+  }

@@ -1,0 +1,90 @@
+.detalhe {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background: linear-gradient(135deg, #ffe4e1, #f0f8ff, #ffe4b5);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #222;
+    position: relative;
+    border-top: 8px solid #ff69b4;
+    border-bottom: 8px solid #87cefa;
+  }
+  
+  /* Título com cores vibrantes */
+  .detalhe h1 {
+    text-align: center;
+    color: #ff4500;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+  }
+  
+  /* Parágrafos com cores e linhas mais vivas */
+  .detalhe p {
+    font-size: 1.2rem;
+    color: #444;
+    margin-bottom: 20px;
+    padding: 0 10px;
+    line-height: 1.6;
+    background-color: #faf0e6;
+    border-radius: 8px;
+    padding: 10px;
+  }
+  
+  /* Imagens e gifs menores, com fundo colorido e sombra */
+  .detalhe img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+    max-width: 20px; /* tamanho bem reduzido para gifs e imagens */
+    height: auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+    background-color: #ffe4e1;
+  }
+  
+  /* Efeito hover para gifs e imagens menores */
+  .detalhe img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.3);
+  }
+  
+  /* Botão com cores fortes e efeito de destaque */
+  .botao {
+    display: block;
+    margin: 30px auto 10px auto;
+    padding: 12px 24px;
+    background-color: #ff69b4;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .botao:hover {
+    background-color: #ff1493;
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  }
+  
+  /* Responsividade para telas menores com gifs e imagens ainda menores */
+  @media(max-width: 600px) {
+    .detalhe {
+      padding: 10px;
+    }
+    h1 {
+      font-size: 1.5rem;
+    }
+    .botao {
+      width: 100%;
+      padding: 14px;
+    }
+    .detalhe img {
+      max-width: 15px; /* ainda menor para telas pequenas */
+    }
+  }

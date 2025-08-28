@@ -1,0 +1,49 @@
+:root {
+    --color-primary: #2C3E50;
+    --color-secondary: #2980B9;
+    --color-background: #ECF0F1;
+    --color-text: #2C3E50;
+    --color-accent: #E67E22;
+    --color-hover: #3498DB;
+    --color-link: #34495E;
+    --color-link-hover: #E67E22;
+  }
+  
+  .menuContainer {
+    background-color: var(--color-primary);
+    padding: 15px 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  }
+  
+  .menuList {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .menuItem a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+  }
+  
+  .menuItem a:hover {
+    background-color: var(--color-hover);
+    color: #fff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transform: translateY(-2px);
+  }
+  
+  .menuItem a.active,
+  .menuItem a:focus {
+    background-color: var(--color-secondary);
+    color: #fff;
+  }

@@ -1,0 +1,23 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+  }
+  
+  .imagemLateral {
+    flex: 0 0 auto;
+    margin: 0 10px;
+  }
+  
+  .imagem {
+    max-width: 150px;
+    height: auto;
+    display: block;
+    border-radius: 30px;
+  }
+  
+  .conteudo {
+    max-width: 600px;
+    padding: 0 20px;
+  }

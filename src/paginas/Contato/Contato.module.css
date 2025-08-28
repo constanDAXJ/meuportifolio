@@ -1,0 +1,109 @@
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .titulo {
+    font-size: 2.5em;
+    font-weight: 600;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  
+  .infoSection {
+    width: 100%;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  
+  .subTitulo {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+  }
+  
+  .paragraph {
+    font-size: 1.1em;
+    line-height: 1.5;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .formSection {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .input, .textarea {
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  .input:focus, .textarea:focus {
+    border-color: #007aff;
+  }
+  
+  .textarea {
+    height: 120px;
+    resize: vertical;
+  }
+  
+  .botao {
+    padding: 14px;
+    background-color: #007aff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .botao:hover {
+    background-color: #0051c2;
+  }
+  
+  .contatosAdicionais {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 800px;
+  }
+  
+  .contatoItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .contatoTitulo {
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  
+  .contatoInfo {
+    font-size: 1em;
+    color: #555;
+  }
